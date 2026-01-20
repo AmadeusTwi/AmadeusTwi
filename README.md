@@ -2,7 +2,7 @@
 
 - 🔨 I’m currently building [Steamify](https://github.com/AmadeusTwi/steamify)
 
-- 📝 All of my projects & blog are available at [AmadeusTwi.dev](AmadeusTwi.dev)
+- 📝 All of my projects & blog are available at [AmadeusTwi.dev](https://amadeustwi.dev/)
 
 <!-- ### Blog posts -->
 <!-- BLOG-POST-LIST:START -->
