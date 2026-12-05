@@ -1,6 +1,6 @@
 ![github-header-image](https://github.com/AmadeusTwi/AmadeusTwi/assets/23616925/fe8e1297-fe04-44f8-b153-bb433f3db006)
 
-- 🔨 I’m currently building [Steamify](https://github.com/AmadeusTwi/steamify)
+- 🔨 I’m currently building [Tiero](https://tiero.amadeustwi.dev/) and Elsewhen
 
 - 📝 All of my projects & blog are available at [AmadeusTwi.dev](https://amadeustwi.dev/)
 
